@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Galería - Mi Sitio Web</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f9f4;
+    margin:0;
+    text-align:center;
+}
+
+nav{
+    background-color:#2c3e50;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f1c40f;
+}
+
+h1{
+    color:#27ae60;
+    margin-top:20px;
+}
+
+/* Galería mejorada */
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centra horizontalmente */
+    align-content: center;   /* Centra verticalmente si hay varias filas */
+    gap: 25px;
+    padding: 30px;
+    min-height: 70vh; /* altura mínima para centrar los items */
+}
+
+.item{
+    background:white;
+    width:250px;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.item img{
+    width:100%;
+    border-radius:10px;
+}
+
+.item h2{
+    color:#16a085;
+    margin:10px 0 5px;
+}
+
+.item p{
+    font-size:14px;
+    margin:0;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="Inicio.html">Inicio</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="servicios.html">Servicios</a>
+<a href="contacto.html">Contacto</a>
+<a href="galeria.html">Galería</a>
+</nav>
+
+<h1>🌸 Galería de Nuestros Productos 🌿</h1>
+
+<div class="galeria">
+
+<div class="item">
+<h2>🌹 Flores Coloridas</h2>
+<img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d" alt="Flores Coloridas">
+<p>
+Ofrecemos flores hermosas y coloridas como rosas, margaritas y girasoles.
+Perfectas para decorar tu hogar o jardín. 🌺
+</p>
+</div>
+
+<div class="item">
+<h2>🌱 Abono para Plantas</h2>
+<img src="https://images.unsplash.com/photo-1592150621744-aca64f48394a" alt="Abono para Plantas">
+<p>
+Contamos con abonos naturales y fertilizantes que ayudan
+a que tus plantas crezcan más fuertes y saludables. 🌿
+</p>
+</div>
+
+<div class="item">
+<h2>🪴 Herramientas de Jardinería</h2>
+<img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b" alt="Herramientas de Jardinería">
+<p>
+Tenemos herramientas como palas, guantes, tijeras de poda
+y regaderas para facilitar el cuidado de tu jardín. 🧤
+</p>
+</div>
+
+<div class="item">
+<h2>🌻 Plantas Decorativas</h2>
+<img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735" alt="Plantas Decorativas">
+<p>
+También vendemos plantas ornamentales ideales para patios,
+jardines y decoración de interiores. 🌼
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
